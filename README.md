@@ -196,26 +196,6 @@ http://127.0.0.1:5000
 
 ---
 
-## 📸 Screenshots
-
-### Home Page
-
-(Add Screenshot Here)
-
----
-
-### Dashboard
-
-(Add Screenshot Here)
-
----
-
-### ATS Score
-
-(Add Screenshot Here)
-
----
-
 ## 🔮 Future Improvements
 
 - AI Resume Rewriting
@@ -246,11 +226,12 @@ http://127.0.0.1:5000
 
 Computer Science Engineering Student
 
-GitHub:
-(Add Your GitHub Link)
 
 LinkedIn:
-(Add Your LinkedIn Link)
+www.linkedin.com/in/
+santhiya2005
+
+
 
 Email:
 santhiyagsk005@gmail.com
